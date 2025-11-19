@@ -22,5 +22,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Message communication using Wearable Data Layer"
+rootProject.name = "Comunicación usando DataLayer con móbil y con wearable"
 include(":app",":wear")
